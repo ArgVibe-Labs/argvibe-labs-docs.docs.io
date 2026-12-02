@@ -49,7 +49,7 @@ Manage or cancel renewal through [Google Play subscriptions](https://play.google
 
 ## Need help or want to submit a deletion request
 
-Email [contact@argvibe.com](mailto:contact@argvibe.com?subject=SpendCanvas%20data%20deletion%20request) with the subject **SpendCanvas data deletion request**. You can submit a request without installing or opening the app.
+Email [support.spendcanvas@argvibe.com](mailto:support.spendcanvas@argvibe.com?subject=SpendCanvas%20data%20deletion%20request) with the subject **SpendCanvas data deletion request**. You can submit a request without installing or opening the app.
 
 Tell us whether your request concerns a guest profile, a Google-linked profile, Google Drive backups, or information you previously sent to support. If it concerns a Google-linked profile, include the email address associated with that profile. Do not send passwords, Google verification codes, payment details, receipts, or your financial records.
 
