@@ -3,7 +3,7 @@
 **Effective date:** 15 October 2026  
 **App:** SpendCanvas  
 **Provider:** ArgVibe Labs LLP  
-**Contact:** contact@argvibe.com
+**Contact:** support.spendcanvas@argvibe.com
 
 These Terms of Service govern your use of SpendCanvas. By selecting the agreement checkbox and continuing as a guest or with Google, you agree to these Terms and acknowledge the [Privacy Policy](privacy-policy.md). The Privacy Policy governs how personal information is handled; these Terms govern other aspects of using the app. If you do not agree, do not continue into the app.
 
@@ -17,9 +17,11 @@ SpendCanvas is intended for people aged 18 or older. By checking the age confirm
 
 SpendCanvas lets you record and review personal expenses, income, budgets, recurring items, and related information. Receipt scanning suggests details for your review. The app is a recordkeeping tool; it does not provide financial, tax, accounting, investment, or legal advice. You are responsible for checking entries, calculations, reports, and scanned suggestions before relying on them.
 
-You can use a local guest profile or sign in with Google. Google sign-in selects a separate local profile and can enable optional Google Drive backup and restore. The app does not maintain a SpendCanvas account server or provide live synchronization between devices.
+You can use a local guest profile or sign in with Google. Google sign-in opens a local profile associated with your Google account; if you choose, you can link existing guest data to that profile. Google sign-in can enable optional Google Drive backup and restore. The app does not maintain a SpendCanvas account server or provide live synchronization between devices.
 
-SpendCanvas is currently offered without an in-app charge. If paid features or services are introduced, their price and applicable terms will be shown before purchase. Purchases and refunds are also subject to the applicable app-store rules and mandatory consumer law.
+Adding new expenses and income requires an active SpendCanvas subscription, including during any available free trial. Eligible Google Play accounts can start a three-day free trial of the monthly subscription. The trial starts when you confirm the subscription in Google Play and converts to a paid, automatically renewing monthly subscription unless you cancel before the trial ends. The Google Play offer shows the current price, billing period, trial eligibility, renewal terms, and cancellation information before you subscribe. You can manage or cancel your subscription through Google Play. Cancellation stops future renewal; access continues until the end of the current trial or paid period. Purchases and refunds are subject to applicable Google Play rules and mandatory consumer law.
+
+When subscription access ends, your saved records remain available to view, edit, and delete, but you cannot add new expenses or income until you subscribe again. Subscription access uses your Google Play purchasing account, covers the profiles on the device, and can be restored on another device using the same Google Play account. This purchasing account can differ from the Google account used for SpendCanvas's Drive features. Deleting a SpendCanvas profile or uninstalling the app does not cancel a Google Play subscription.
 
 ## Your data and backups
 
@@ -65,4 +67,4 @@ If a court finds part of these Terms unenforceable, the remaining parts continue
 
 ## Contact
 
-For questions about these terms, contact **ArgVibe Labs LLP** at **contact@argvibe.com**.
+For questions about these terms, contact **ArgVibe Labs LLP** at **support.spendcanvas@argvibe.com**.
