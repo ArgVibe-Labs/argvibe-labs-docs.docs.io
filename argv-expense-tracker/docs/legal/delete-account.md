@@ -41,11 +41,11 @@ Reinstalling is optional. You can instead manage the stored app data through Goo
 - **Google purchase and payment records** are managed and retained by Google under its policies. Deleting a SpendCanvas profile does not delete your Google account.
 - **Support correspondence** is separate from the app's local profile. You can request its deletion by email. If any information must be retained for a legal obligation, we will explain the applicable reason and retention period when responding.
 
-## Cancel your subscription separately
+## If you have a subscription
 
-Deleting a profile, removing Drive backups, clearing app data, or uninstalling SpendCanvas does **not** cancel a Google Play subscription.
+Deleting a profile, removing Drive backups, clearing app data, or uninstalling SpendCanvas does **not** cancel a Google Play subscription, if you have one.
 
-Manage or cancel renewal through [Google Play subscriptions](https://play.google.com/store/account/subscriptions), or open **Profile → Subscription → Manage or cancel in Google Play** in SpendCanvas.
+Manage or cancel renewal through [Google Play subscriptions](https://play.google.com/store/account/subscriptions). In versions that offer subscriptions, you can also open **Profile → Subscription → Manage or cancel in Google Play** in SpendCanvas.
 
 ## Need help or want to submit a deletion request
 
